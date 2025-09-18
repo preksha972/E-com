@@ -1,0 +1,54 @@
+header
+{   display: flex;;
+    
+    align-itmes:center;
+}
+.one{
+    
+        color:black;
+        float: left;      
+}
+
+.two
+{
+    border-radius: 200px;
+}
+body
+{
+    background-image:url(background.jpeg);
+    background-repeat: no-repeat;
+    background-size: 100% 800%;
+}
+button
+{
+    width: 100px;
+    height:30px;
+}
+
+#four
+{
+
+    margin:100px;
+}
+#for
+{   
+    justify-content: center;
+   background-color: khaki;
+   height: 500px;
+  width: 500px;
+  padding:50px;
+  margin:20px;
+}
+form{
+    justify-content: center;
+   background-color:lightblue;
+   height: 200px;
+  width: 200px;
+  padding:50px;
+  margin:20px;
+
+}
+.seven
+{
+    font-size: 20px;;
+}
